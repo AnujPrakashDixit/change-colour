@@ -1,0 +1,96 @@
+/* Import the pixel font */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* General styling matching the image's feel */
+body {
+    font-family: 'Press Start 2P', cursive;
+    /* Olive green background from the image */
+    background-color: #7b8d42; 
+    /* Repeating gradient for the scanline effect */
+    background-image: linear-gradient(rgba(0,0,0,0.05) 50%, transparent 50%);
+    background-size: 100% 4px;
+    color: #404a23; /* Dark olive text color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 1rem;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Main container styled like the image's dialog box */
+.main-container {
+    border: 4px solid #404a23; /* Dark border */
+    background-color: #a5b56d; /* Light olive fill */
+    /* Inset shadow to create the inner highlight/shadow bevel */
+    box-shadow: inset 4px 4px 0px #c3ce9f; 
+    text-align: center;
+    padding: 2rem;
+    border-radius: 8px; /* Rounded pixel corners */
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Title text */
+h1 {
+    color: #404a23; /* Dark olive title */
+    letter-spacing: 2px;
+    font-size: 1.5rem; /* Adjusted size */
+    margin-bottom: 2rem;
+    text-shadow: none;
+}
+
+/* This rule creates the 2x2 layout from the image */
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    gap: 1.5rem; /* Space between buttons */
+}
+
+/* Base button style for the raised pixel look */
+.btn {
+    background-color: #e0e0e0; /* Light gray button face */
+    color: #333;
+    
+    /* This creates the 3D raised border effect */
+    border-style: solid;
+    border-width: 4px;
+    /* Top/Left highlight, Bottom/Right shadow */
+    border-color: #ffffff #7b7b7b #7b7b7b #ffffff; 
+    
+    padding: 1rem;
+    cursor: pointer;
+    transition: all 0.1s ease-out;
+    position: relative;
+    font-size: 1.125rem;
+    font-family: 'Press Start 2P', cursive;
+    width: 100%;
+    border-radius: 8px; /* Match container rounding */
+}
+
+/* The active state simulates pressing the button down */
+.btn:active {
+    /* Invert the border colors to look "pressed" */
+    border-color: #7b7b7b #ffffff #ffffff #7b7b7b;
+    transform: translate(2px, 2px); /* Slight push */
+}
+
+/* Specific colors for each button's text, 
+   with a 2px shadow to match the image */
+#red { 
+    color: #E3311E; 
+    text-shadow: 2px 2px #8a1c0f;
+}
+#blue { 
+    color: #396BBE; 
+    text-shadow: 2px 2px #1e427b;
+}
+#green { 
+    color: #4E8234; 
+    text-shadow: 2px 2px #2f501d;
+}
+#yellow { 
+    color: #FECB05; 
+    text-shadow: 2px 2px #A98100;
+} 
